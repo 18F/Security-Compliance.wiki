@@ -25,8 +25,6 @@ This guide hasn't been entirely useful. I'm pretty well versed with the set of d
 - Recognizing that CIOs and Authorizing Officials are Senior Executive Service professionals that have specific ECQs would improve those roles. 
 
 
-
-
 ## A.5  Describe the potential benefits or challenges experienced when aligning the Performance Measurement Guide for Information Security more closely with other related standards, guidelines, or resources (e.g., NIST SP 800-53A, Assessing Security and Privacy Controls in Federal Information Systems and Organizations; NIST SP 800-30, Guide for Conducting Risk Assessments).
 
 - Doesn't seem to account for measuring the performance of contractors who do a bulk of the work or what contract language to include or what type of contract works best. 
@@ -50,21 +48,44 @@ For myself personally, I do a blended approach of taking the elements of what my
 
 ## B.2  Describe how performance measurements enable your organization to improve information security accountability and bolster your information security activities’ effectiveness.
 
-Currently, we're faced 
+Currently, we don't include performance measurements to improve information security accountability, but due to this publication, it is something that [we're considering](https://github.com/18F/tts-tech-portfolio/issues/661#issuecomment-742908066). 
 
 ## B.3  Describe how your performance measurements provide quantifiable data for assessing individual information systems, and enterprise-wide information security programs.
 
+Not applicable to our organization.
+
+
 ## B.4  Describe how your organization assesses the impact that your information system and program security activities have on the ability to carry out the organization’s mission and demonstrate that your information security practices contribute to the organization's successful operations.  If applicable, explain the relationship and use of performance measurement between security risk management and enterprise risk management.
+
+Not applicable to our organization.
+
 
 ## B.5  Describe how measurements are used throughout the system development life cycle (SDLC) to monitor the implementation of appropriate security controls.
 
+Not applicable to our organization.
+
 ## B.6  Describe how performance measurements help your organization implement and maintain a cybersecurity risk management program.
+
+Not applicable to our organization.
 
 ## B.7  Describe any existing tools, resources, or publications that your organization uses to measure cybersecurity risk.
 
+We use the following tools when doing cybersecurity activities...
+- https://before-you-ship.18f.gov/
+- https://typist.risk-redux.io/information_types
+- https://plantuml.com/
+- https://open-control.org/ 
+- https://engineering.18f.gov/
+- Google Sheets
+
 ## B.8  Describe how your organization facilitates communications by making the performance measurements related to information security more relatable and actionable to C-suite executives. For example, describe how risk level implications impact business processes and goals.
+
+Not currently something we're doing, but created an [issue](https://github.com/18F/Security-Compliance/issues/8) around it. 
 
 ## B.9  Describe how your organization manages common taxonomy for performance measurement related to information security to facilitate better communication between different parts of the organization and stakeholders.
 
+Not applicable to our organization.
+
 ## B.10  Describe how your company creates a culture of awareness and transparency while incorporating and improving quantifiable performance measurements over time.
 
+We currently do not have quantifiable performance measurements for cybersecurity, nor for our culture of awareness and transparency at the TTS organizational level. This is something we plan on submitting into our quarterly organizational Sprints to focus on accomplishing. 
