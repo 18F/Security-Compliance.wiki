@@ -35,8 +35,62 @@ This guide hasn't been entirely useful. I'm pretty well versed with the set of d
 ### Dynamic
 
 - Resource Allocation Suggestions
+- Relationship to Other NIST Documents
+- Roles and Responsibilities
+- R&R: PM/ISO
+- R&R: ISSO
+- R&R: Other
+- Benefits of Using Measures
+- Implementation Measures
+- Effectiveness/Efficiency Measures
+- Impact Measures
+- Organizational Considerations
+- Manageability
+- Data Management Concerns
+- Automation of Measurement Data Collection
+- Legislative and Strategic Drivers
+- Legislative Considerations
+- Federal Enterprise Architecture
+- Linkage Between Enterprise Strategic Planning and Information Security
+- Stakeholder Interest Identification
+- Measures Development and Approach
+- Measures Prioritization and Selection
+- Establishing Performance Targets
+- Measures Development Template
+- Feedback within the measures development process
+- Candidate Measures
+- Acronyms
+- References
+- Specifications for Minimum Security Requirements
 
 ### Static
+- Purpose and Scope
+- Audience
+- History
+- Critical Success Factors
+- Document Organization
+- R&R: Agency Head
+- R&R: CIO
+- R&R: SAISO
+- Definition
+- Types of Measures
+- Measurement Considerations
+- Information Security Management Program Scope
+- Individual Information Systems
+- System Development Life Cycle
+- Enterprise-Wide Programs
+- GPRA
+- FISMA
+- Goals and Objectives Definition
+- Information Security Policies, Guidelines and Procedures Review
+- Information Security Program Implementation Review
+- Measures Development and Selection
+- Prepare for Data Collection
+- Collect Data and Analyze Results
+- Identify Corrective Actions
+- Develop Business Case and Obtain Resources
+- Apply Corrective Actions
+
 
 # B. Awareness, Applications, and Uses of the Performance Guide for Information Security
 
