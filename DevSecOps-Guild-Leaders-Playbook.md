@@ -1,0 +1,4 @@
+- Set up closed captioning
+- Check to make sure the meeting is on the TTS Guild Meetings & Office Hours calendar
+- Drop an announcement in the appropriate channels
+- Create slides if necessary
